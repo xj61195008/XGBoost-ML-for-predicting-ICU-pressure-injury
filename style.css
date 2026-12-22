@@ -1,0 +1,60 @@
+/* Page and native controls */
+[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stAppDeployButton"], #MainMenu, footer {display:none !important;}
+[data-testid="stMainBlockContainer"], .block-container {max-width:1260px; padding:1.45rem 2.2rem 1rem !important;}
+[data-testid="stAppViewContainer"], .stApp {background:#f1f5f8;}
+.st-key-entry, .st-key-score {padding:1.35rem 1.55rem 1.25rem; background:white; border:1px solid #d9e3ec; border-radius:14px;}
+.st-key-entry [data-testid="stVerticalBlock"] {gap:0.85rem;}
+.st-key-entry [data-testid="stWidgetLabel"] p,.st-key-entry [data-testid="stCheckbox"] p {font-size:15px; color:#223d57; line-height:1.32;}
+.st-key-entry [data-testid="stNumberInputContainer"] {background:#f3f6f9; border-color:#d9e3ec; border-radius:7px;}
+.st-key-entry [data-testid="stNumberInputContainer"] input {font-size:17px; font-variant-numeric:tabular-nums;}
+.st-key-entry [data-testid="stCheckbox"] label {align-items:center;}
+.st-key-entry [data-testid="stFormSubmitButton"] button, .st-key-entry [data-testid="stButton"] button {min-height:2.7rem; border-radius:8px;}
+.st-key-entry button p {font-size:15px; font-weight:600;}
+/* App typography */
+.ui {font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-size:16px; line-height:1.32; color:#162f47;}
+.brand {display:flex; align-items:center; gap:17px; padding-bottom:2px;}
+.brand strong {font-size:29px; font-weight:750; letter-spacing:-1.1px; color:#145995;}
+.brand .topic {border-left:1px solid #bbcbd9; padding-left:17px; font-size:21px; font-weight:620; letter-spacing:-0.45px;}
+.brand .badge {margin-left:auto; font-size:14px; font-weight:570; padding:5px 11px; border-radius:6px; color:#435e75; background:#e3ebf2;}
+.subhead {font-weight:650; font-size:20px; letter-spacing:-0.35px;}
+.entrytop {display:flex; align-items:center; justify-content:space-between; gap:10px;}
+.note {font-size:14px; color:#4c667d;}
+.entrytop .note {font-weight:500; color:#145995;}
+.inputgroup {border-top:1px solid #dbe4eb; padding-top:17px; font-size:15px; font-weight:600; line-height:1.32;}
+.example {line-height:1.42; margin-top:1px;}
+.summary {display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:15px; border-bottom:1px solid #dbe4eb;}
+.prob {font-size:38px; font-weight:700; color:#113b5d; line-height:1.05; letter-spacing:-1.1px; font-variant-numeric:tabular-nums; margin-top:5px;}
+.prob span {font-size:25px; padding-left:1px;}
+.status {text-align:right;}
+.tag {font-size:16px; font-weight:650; background:#e7f1f9; color:#155785; padding:5px 11px; border-radius:6px; display:inline-block; margin-bottom:6px;}
+.tag.high {background:#ffede7; color:#a23b21;}
+.chhead {display:flex; align-items:baseline; justify-content:space-between; margin:15px 0 9px; gap:10px;}
+/* Equal-length scale on either side of zero */
+.row {display:grid; grid-template-columns:minmax(152px,36%) minmax(32px,1fr) 65px; align-items:center; column-gap:7px; min-height:28px;}
+.caption {font-size:13px; font-weight:500; line-height:1.2; color:#486379; padding-bottom:4px;}
+.direction {display:flex; justify-content:space-between; gap:3px; font-weight:600;}
+.track {position:relative; align-self:stretch; min-height:24px;}
+.track::after {content:''; display:block; position:absolute; top:0; bottom:0; left:50%; width:1px; background:#99adbf;}
+.bar {position:absolute; top:50%; transform:translateY(-50%); height:12px;}
+.bar.minus {right:50%; background:#2474a9; border-radius:2px 0 0 2px;}
+.bar.plus {left:50%; background:#c95737; border-radius:0 2px 2px 0;}
+.plusink {color:#ad4226;}
+.minusink {color:#1c669a;}
+.feature {font-size:14.5px; font-weight:500;}
+.value {font-size:14px; font-weight:600; text-align:right; font-variant-numeric:tabular-nums;}
+.baseline {margin-top:11px; border-top:1px solid #dbe4eb; padding-top:11px; display:flex; justify-content:space-between; gap:10px; font-variant-numeric:tabular-nums;}
+@media (max-width:1030px) {
+ [data-testid="stMainBlockContainer"], .block-container {padding:1rem !important;}
+ .st-key-entry,.st-key-score {padding:1rem;}
+ .st-key-entry [data-testid="stWidgetLabel"] p,.st-key-entry [data-testid="stCheckbox"] p,.feature {font-size:14px;}
+ .row {grid-template-columns:minmax(133px,36%) 1fr 56px; column-gap:4px;}
+ .direction {font-size:12px;}
+ .chhead {gap:5px;}
+}
+@media (max-width:730px) {
+ .brand {flex-wrap:wrap; gap:7px 12px;}
+ .brand .topic {font-size:17px; border-left:0; padding-left:0;}
+ .brand .badge {margin-left:0; font-size:12px;}
+ .chhead, .summary, .baseline {flex-wrap:wrap;}
+ .row {grid-template-columns:minmax(121px,38%) 1fr 52px;}
+}
